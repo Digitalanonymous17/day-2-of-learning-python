@@ -32,6 +32,10 @@ elif unit == "kilogram":
     print(f"your weight in pounds is {round(weight * 2.205, 2)}")
 elif unit == "Kilogram":
     print(f"your weight in pounds is {round(weight * 2.205, 2)}")
+elif unit == "P":
+    print(f"your weight in kg is {round(weight / 2.205, 2)}")
+elif unit == "p":
+    print(f"your weight in kg is {round(weight / 2.205, 2)}")
 elif unit == "L":
     print(f"your weight in kg is {round(weight / 2.205, 2)}")
 elif unit == "l":
